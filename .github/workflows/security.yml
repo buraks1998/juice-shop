@@ -28,12 +28,12 @@ jobs:
             --exit-code 0
 
       # 2. SAST
-      - name: Semgrep - SAST
+            - name: Semgrep - SAST
         run: |
           docker run --rm \
             -v "$GITHUB_WORKSPACE:/src" \
             semgrep/semgrep \
-            scan --config auto \
+            semgrep scan --config auto \
             --json --output /src/semgrep.json /src
 
       # 3. SCA
