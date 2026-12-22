@@ -28,7 +28,7 @@ jobs:
             --exit-code 0
 
       # 2. SAST
-            - name: Semgrep - SAST
+       - name: Semgrep - SAST
         run: |
           docker run --rm \
             -v "$GITHUB_WORKSPACE:/src" \
